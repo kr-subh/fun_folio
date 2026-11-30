@@ -256,7 +256,7 @@ export const Hero3D: React.FC = () => {
               SUBHASH
             </span>
             <span className="font-cursive block bg-gradient-to-r from-[#FFFFFF] via-[#FEF08A] to-[#FACC15] bg-clip-text text-5xl font-normal tracking-normal normal-case text-transparent drop-shadow-[0_4px_20px_rgba(0,0,0,0.95)] sm:text-6xl md:text-7xl lg:text-8xl">
-              Kumar Yadav
+              Kumar
             </span>
           </motion.h1>
 

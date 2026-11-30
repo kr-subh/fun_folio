@@ -67,8 +67,8 @@ export interface VaultProject {
 }
 
 export const DEVELOPER_PROFILE = {
-  name: 'Subhash Kumar Yadav',
-  codename: 'AGENT-S.K.Y.',
+  name: 'Subhash Kumar',
+  codename: 'AGENT-S.K.',
   title: 'Full-Stack Developer & Security Researcher | React Specialist',
   subhead: 'Architecting Web Realities | Breaching Digital Barriers | Class of 2029',
   education: {
